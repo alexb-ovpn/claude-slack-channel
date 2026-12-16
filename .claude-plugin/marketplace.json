@@ -1,0 +1,12 @@
+{
+  "name": "claude-slack-channel",
+  "owner": { "name": "claude-slack-channel" },
+  "plugins": [
+    {
+      "name": "slack-channel",
+      "description": "Slack channel for Claude Code: your own Slack bot relays mentions and DMs into your session and answers as itself.",
+      "category": "productivity",
+      "source": "./plugins/slack-channel"
+    }
+  ]
+}

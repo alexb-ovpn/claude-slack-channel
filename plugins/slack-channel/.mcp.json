@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slack-channel": {
+      "command": "npm",
+      "args": ["--prefix", "${CLAUDE_PLUGIN_ROOT}", "run", "--silent", "start"]
+    }
+  }
+}

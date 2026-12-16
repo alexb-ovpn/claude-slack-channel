@@ -1,0 +1,6 @@
+{
+  "name": "slack-channel",
+  "description": "Slack channel for Claude Code — your own Slack bot brings @mentions and DMs into your session and replies as itself. Configured in ~/.claude/channels/slack/config.json.",
+  "version": "0.3.0",
+  "keywords": ["slack", "messaging", "channel", "mcp"]
+}

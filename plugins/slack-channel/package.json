@@ -1,0 +1,21 @@
+{
+  "name": "claude-channel-slack",
+  "version": "0.3.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.19" },
+  "scripts": {
+    "start": "npm install --silent --no-audit --no-fund --omit=dev >&2 && node server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@slack/socket-mode": "^3.2.0",
+    "@slack/web-api": "^8.9.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
