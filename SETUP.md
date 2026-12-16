@@ -21,7 +21,7 @@ reachable from the internet.
 ## 1. Get the code
 
 ```sh
-git clone <this repository's URL> claude-slack-channel
+git clone https://github.com/alexb-ovpn/claude-slack-channel.git
 cd claude-slack-channel
 ```
 
@@ -104,7 +104,7 @@ In the folder whose `CLAUDE.md` or `AGENTS.md` describes the bot (its
 persona, what it should do, when to stay silent), start `claude` and run:
 
 ```
-/plugin marketplace add <path to this folder, or owner/repo on GitHub>
+/plugin marketplace add alexb-ovpn/claude-slack-channel
 /plugin install slack-channel@claude-slack-channel
 /exit
 ```
