@@ -6,9 +6,19 @@ cd "$(dirname "$0")"
 
 printf 'Bot name, up to 35 characters (e.g. Optimus Prime (Alex)): '
 read -r BOT_NAME
-printf 'Your name, shown in the bot description: '
+echo
+echo 'The bot description will read:'
+echo '  "Claude Code bot of <your name>. Mention it in a channel or DM it."'
+printf 'Your name, to put in place of <your name> (e.g. Alex Smith): '
 read -r OWNER_NAME
 export BOT_NAME OWNER_NAME
+
+echo
+echo 'Your bot:'
+echo "  Name:        $BOT_NAME"
+echo "  Description: Claude Code bot of $OWNER_NAME. Mention it in a channel or DM it."
+printf 'Press Enter to continue, or Ctrl+C to start over. '
+read -r _
 
 # Node does the JSON editing and URL encoding, so names with quotes or
 # parentheses come through intact.
